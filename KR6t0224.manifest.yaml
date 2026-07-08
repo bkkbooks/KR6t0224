@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0224/v1
+canonical_location: https://kanripo.org/bkk/KR6t0224/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0224_001.yaml, hash: 'sha256:0d435888967343294c2163854a2807d7aea6632d899b0113e5571a9ef5aba90c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0224_001.markers.yaml, hash: 'sha256:470f14f4bf5e9dec571b29202043519656a228e7aa8ace3ef15aa8419b168ea3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 7903
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0224_T_001-0027b08.h.1
+    span:
+    - body
+    - 0
+    - 7903
+  label: 金剛頂經蓮花部心念誦次第
+  type: section
+  level: 2
+metadata:
+  title: 金剛頂經蓮華部心念誦次第沙汰
+  identifiers:
+    krp: KR6t0224
+    canon: T
+    vol: '79'
+    'no': '2518'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0224.xml
+  edition:
+    short: bkk
+hash: sha256:553cbdf8bea8a4ece2aaf4440582ec8d3eb95361743a118964c8b16929a163d5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T

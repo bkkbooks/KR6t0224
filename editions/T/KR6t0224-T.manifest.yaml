@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0224/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0224/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0224_001-T.yaml, hash: 'sha256:ef82384077412735956978b94c052bcbe63bd3adbaecb87c031db881c121239d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0224_001-T.markers.yaml, hash: 'sha256:a15d94da8b1b7b17bc8247df94960333bd23ac91ef9c81a192f35a1b9cf37f79'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 7903
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0224_T_001-0027b08.h.1
+    span:
+    - body
+    - 0
+    - 7903
+  label: 金剛頂經蓮花部心念誦次第
+  type: section
+  level: 2
+metadata:
+  title: 金剛頂經蓮華部心念誦次第沙汰
+  identifiers:
+    krp: KR6t0224
+    canon: T
+    vol: '79'
+    'no': '2518'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0224.xml
+  edition:
+    short: T
+hash: sha256:c6e3c49d5f22d96288709c320106a20cff476dc5b651f6f73aa21188beb0536d
